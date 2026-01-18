@@ -1,0 +1,3 @@
+# Abstract
+
+The AI Health Assistant Chatbot is an intelligent web application designed to provide preliminary health advice based on user-described symptoms. Leveraging natural language processing and machine learning techniques, the system retrieves relevant information from a curated set of health FAQs. Built with a React frontend for user interaction, a Flask backend for API management, and MongoDB for data persistence, the chatbot offers a seamless experience for users seeking quick health insights. The AI component employs Retrieval-Augmented Generation (RAG) principles to match user queries with appropriate responses, ensuring contextually relevant advice while including disclaimers about the limitations of AI-generated medical information.
