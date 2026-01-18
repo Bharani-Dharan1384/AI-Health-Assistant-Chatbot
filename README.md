@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Health Assistant Chatbot
 
 ## Project Overview
@@ -102,3 +103,7 @@ Data flow: User → Frontend → Backend API → AI Module (retrieve FAQ) → Ba
 ## Disclaimer
 
 This application provides AI-generated health advice based on pre-defined FAQs and is not a substitute for professional medical advice. Always consult a healthcare professional for medical concerns.
+=======
+# AI-Health-Assistant-Chatbot
+CTS NPN – AI Health Assistant Chatbot
+>>>>>>> 46af78d0777e49f1c0cc3d115ecddbb93a25e684
